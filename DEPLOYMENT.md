@@ -1,6 +1,6 @@
 # Deployment Guide
 
-This guide will help you deploy your SLS Digital Agency website to various platforms.
+This guide will help you deploy your TechVerz Digital Agency website to various platforms.
 
 ## 🚀 Quick Deploy to Vercel (Recommended)
 
@@ -135,10 +135,10 @@ CMD ["node", "server.js"]
 
 ```bash
 # Build
-docker build -t sls-digital .
+docker build -t techverz-digital .
 
 # Run
-docker run -p 3000:3000 sls-digital
+docker run -p 3000:3000 techverz-digital
 ```
 
 ## ☁️ AWS Amplify

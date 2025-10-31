@@ -6,8 +6,8 @@ import { CTASection } from '@/components/sections/CTASection';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About Us | SLS Digital Agency',
-  description: 'Learn about SLS Digital Agency - our story, mission, values, and the team behind your digital success.',
+  title: 'About Us | TechVerz Digital Agency',
+  description: 'Learn about TechVerz Digital Agency - our story, mission, values, and the team behind your digital success.',
 };
 
 export default function AboutPage() {

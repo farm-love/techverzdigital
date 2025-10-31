@@ -6,7 +6,7 @@ import { CTASection } from '@/components/sections/CTASection';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Our Services | SLS Digital Agency',
+  title: 'Our Services | TechVerz Digital Agency',
   description: 'Comprehensive digital marketing services including photo editing, video editing, reels creation, social media management, ad campaigns, and SEO marketing.',
 };
 

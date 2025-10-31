@@ -14,20 +14,20 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "SLS Digital Agency | Transform Your Brand's Digital Presence",
+  title: "TechVerz Digital Agency | Transform Your Brand's Digital Presence",
   description: "Full-service digital marketing agency specializing in photo editing, video editing, reels creation, social media management, ad campaigns, and SEO marketing.",
   keywords: ["digital marketing", "photo editing", "video editing", "social media management", "SEO", "ad campaigns", "reels creation"],
-  authors: [{ name: "SLS Digital Agency" }],
+  authors: [{ name: "TechVerz Digital Agency" }],
   openGraph: {
-    title: "SLS Digital Agency | Transform Your Brand's Digital Presence",
+    title: "TechVerz Digital Agency | Transform Your Brand's Digital Presence",
     description: "Full-service digital marketing agency specializing in photo editing, video editing, reels creation, social media management, ad campaigns, and SEO marketing.",
     type: "website",
     locale: "en_US",
-    siteName: "SLS Digital Agency",
+    siteName: "TechVerz Digital Agency",
   },
   twitter: {
     card: "summary_large_image",
-    title: "SLS Digital Agency | Transform Your Brand's Digital Presence",
+    title: "TechVerz Digital Agency | Transform Your Brand's Digital Presence",
     description: "Full-service digital marketing agency",
   },
   robots: {

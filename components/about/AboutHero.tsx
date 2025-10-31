@@ -34,7 +34,7 @@ export function AboutHero() {
               className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 font-[var(--font-space-grotesk)]"
             >
               About{' '}
-              <span className="gradient-text">SLS Digital</span>
+              <span className="gradient-text">TechVerz</span>
             </motion.h1>
 
             <motion.p

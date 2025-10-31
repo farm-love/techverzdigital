@@ -1,6 +1,6 @@
 # 🚀 Quick Start Guide
 
-Get your SLS Digital Agency website up and running in 5 minutes!
+Get your TechVerz Digital Agency website up and running in 5 minutes!
 
 ## Prerequisites
 
@@ -12,7 +12,7 @@ Get your SLS Digital Agency website up and running in 5 minutes!
 
 ```bash
 # Navigate to project directory
-cd sls-digital-agency
+cd techverz-digital-agency
 
 # Install dependencies
 npm install
@@ -40,7 +40,7 @@ Your site will be available at: **http://localhost:3000**
 
 1. **Company Name & Logo**
    - File: `components/Navigation.tsx` and `components/Footer.tsx`
-   - Change "SLS Digital" to your company name
+   - Change "TechVerz" to your company name
 
 2. **Contact Information**
    - File: `components/contact/ContactInfo.tsx`

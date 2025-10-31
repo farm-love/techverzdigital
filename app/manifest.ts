@@ -2,8 +2,8 @@ import { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'SLS Digital Agency',
-    short_name: 'SLS Digital',
+    name: 'TechVerz Digital Agency',
+    short_name: 'TechVerz',
     description: 'Transform your brand\'s digital presence with our comprehensive marketing solutions',
     start_url: '/',
     display: 'standalone',

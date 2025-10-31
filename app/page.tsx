@@ -1,18 +1,18 @@
-import { HeroSection } from "@/components/sections/HeroSection";
-import { ServicesOverviewEnhanced } from "@/components/sections/ServicesOverviewEnhanced";
-import { StatsSection } from "@/components/sections/StatsSection";
-import { PortfolioPreview } from "@/components/sections/PortfolioPreview";
-import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
+import HeroSectionElite from "@/components/sections/HeroSectionElite";
+import ServicesElite from "@/components/sections/ServicesElite";
+import TrustSignals from "@/components/sections/TrustSignals";
+import PortfolioShowcase from "@/components/sections/PortfolioShowcase";
+import TestimonialsElite from "@/components/sections/TestimonialsElite";
 import { CTASection } from "@/components/sections/CTASection";
 
 export default function Home() {
   return (
     <>
-      <HeroSection />
-      <ServicesOverviewEnhanced />
-      <StatsSection />
-      <PortfolioPreview />
-      <TestimonialsSection />
+      <HeroSectionElite />
+      <ServicesElite />
+      <TrustSignals />
+      <PortfolioShowcase />
+      <TestimonialsElite />
       <CTASection />
     </>
   );

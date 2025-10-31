@@ -1,260 +1,307 @@
-# SLS Digital Agency - Portfolio Website
+# TechVerz Digital Agency - Next.js Website Template
 
-A stunning, high-performance portfolio website for a digital marketing agency featuring advanced animations, 3D elements, and modern UI design.
+<div align="center">
 
-## 🚀 Features
+![Next.js](https://img.shields.io/badge/Next.js-14-black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38bdf8)
+![License](https://img.shields.io/badge/License-Commercial-red)
 
-### Core Features
-- ✨ **Modern UI/UX** - Clean, professional design with glassmorphism effects
-- 🎨 **3D Animations** - Interactive Three.js scenes with floating geometric shapes
-- 🎭 **Framer Motion** - Smooth page transitions and scroll animations
-- 📱 **Fully Responsive** - Mobile-first design that works on all devices
-- ⚡ **High Performance** - Optimized images, code splitting, and lazy loading
-- 🎯 **SEO Optimized** - Meta tags, sitemap, robots.txt, and structured data
-- 🔒 **Type Safe** - Built with TypeScript for better development experience
+**A premium, high-performance digital agency website template built with Next.js 14, featuring stunning 3D animations, modern UI, and fully responsive design.**
 
-### Pages & Sections
+[🚀 View Demo](#) | [📖 Documentation](#quick-start) | [💬 Support](#support)
 
-#### Home Page
-- Hero section with 3D animated background
-- Services overview with interactive cards
-- Animated stats counter
-- Portfolio preview
-- Client testimonials carousel
-- Call-to-action section
+</div>
 
-#### Services Page
-- Detailed service cards with expand/collapse functionality
-- 7 comprehensive services:
-  - Photo Editing
-  - Video Editing
-  - Reels Creation
-  - Social Media Management
-  - Social Media Reach
-  - Ad Campaigns
-  - SEO Marketing
-- Process workflow visualization
-- Pricing tiers
+---
 
-#### Portfolio Page
-- Filterable project grid
-- Case study modals with detailed information
-- Before/After comparisons
-- Project metrics and results
-- Category filtering
+## 🎯 Perfect For
 
-#### Contact Page
-- Multi-step form with validation
-- Real-time form validation using Zod
-- Contact information cards
-- Social media links
-- FAQ section
+- **Digital Marketing Agencies** - Showcase services, portfolio, and case studies
+- **Creative Agencies** - Display your work with style
+- **Freelancers** - Professional portfolio website
+- **Business Consultants** - Service-based business website
+- **Startups** - Modern, conversion-focused landing pages
 
-#### About Page
-- Company story and mission
-- Core values showcase
-- Team member profiles
-- Career opportunities section
+---
 
-## 🛠️ Tech Stack
+## ✨ Key Features
 
+### 🎨 Design & UI
+- **Modern Glassmorphism Design** - Beautiful frosted glass effects
+- **Dark Theme** - Professional dark color scheme with gradient accents
+- **Fully Responsive** - Mobile-first design that works on all devices
+- **Custom Animations** - Smooth page transitions and scroll animations
+- **3D Elements** - Interactive Three.js scenes and floating geometric shapes
+
+### 🚀 Performance
+- **Next.js 14 App Router** - Latest Next.js features and optimizations
+- **Optimized Images** - Automatic image optimization with Next.js Image
+- **Code Splitting** - Automatic code splitting for optimal performance
+- **Lazy Loading** - Components loaded on demand
+- **SEO Optimized** - Built-in SEO with sitemap and robots.txt
+
+### 📄 Pages Included
+- ✅ **Home Page** - Hero, Services, Stats, Portfolio Preview, Testimonials, CTA
+- ✅ **Services Page** - 7 comprehensive service sections with pricing
+- ✅ **Portfolio Page** - Filterable project grid with detailed case studies
+- ✅ **About Page** - Company story, values, and team section
+- ✅ **Contact Page** - Multi-step form with validation
+- ✅ **Blog Page** - Blog listing page (ready for integration)
+- ✅ **Pricing Page** - Pricing tiers and packages
+
+### 🛠️ Tech Stack
 - **Framework**: Next.js 14 (App Router)
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS
 - **Animations**: Framer Motion
 - **3D Graphics**: Three.js, React Three Fiber, Drei
 - **Smooth Scrolling**: Lenis
-- **Form Handling**: React Hook Form
-- **Validation**: Zod
-- **Charts**: Recharts
+- **Form Handling**: React Hook Form + Zod
 - **Icons**: Lucide React
-- **Image Optimization**: Next.js Image
 
-## 📦 Installation
+---
 
-1. **Clone the repository**
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js 18 or higher
+- npm, yarn, or pnpm
+
+### Installation
+
 ```bash
-git clone <repository-url>
-cd sls-digital-agency
-```
+# 1. Extract the template files
+# 2. Navigate to project directory
+cd techverz-digital-agency
 
-2. **Install dependencies**
-```bash
+# 3. Install dependencies
 npm install
-```
 
-3. **Run the development server**
-```bash
+# 4. Run development server
 npm run dev
+
+# 5. Open http://localhost:3000
 ```
 
-4. **Open your browser**
-Navigate to [http://localhost:3000](http://localhost:3000)
+### Build for Production
 
-## 🏗️ Project Structure
-
-```
-sls-digital-agency/
-├── app/                        # Next.js App Router pages
-│   ├── about/                  # About page
-│   ├── contact/                # Contact page
-│   ├── portfolio/              # Portfolio page
-│   ├── services/               # Services page
-│   ├── layout.tsx              # Root layout
-│   ├── page.tsx                # Home page
-│   ├── globals.css             # Global styles
-│   ├── sitemap.ts              # SEO sitemap
-│   └── robots.ts               # SEO robots.txt
-├── components/                 # React components
-│   ├── 3d/                     # Three.js 3D components
-│   ├── about/                  # About page components
-│   ├── contact/                # Contact page components
-│   ├── portfolio/              # Portfolio components
-│   ├── sections/               # Home page sections
-│   ├── services/               # Services components
-│   ├── Navigation.tsx          # Main navigation
-│   ├── Footer.tsx              # Footer component
-│   └── SmoothScroll.tsx        # Smooth scroll wrapper
-├── lib/                        # Utility functions
-│   └── utils.ts                # Helper functions
-├── public/                     # Static assets
-├── tailwind.config.ts          # Tailwind configuration
-├── tsconfig.json               # TypeScript configuration
-├── next.config.mjs             # Next.js configuration
-└── package.json                # Dependencies
-
+```bash
+npm run build
+npm start
 ```
 
-## 🎨 Customization
+---
 
-### Colors
-Edit `tailwind.config.ts` to customize the color scheme:
-```typescript
-colors: {
-  primary: { ... },  // Blue shades
-  accent: { ... },   // Purple/Pink shades
-}
+## 📦 What's Included
+
+```
+techverz-digital-agency/
+├── app/                    # Next.js App Router pages
+│   ├── about/             # About page
+│   ├── blog/              # Blog page
+│   ├── contact/           # Contact page
+│   ├── portfolio/         # Portfolio pages
+│   ├── services/          # Services page
+│   ├── pricing/           # Pricing page
+│   └── layout.tsx         # Root layout
+├── components/            # React components
+│   ├── 3d/               # Three.js 3D components
+│   ├── about/            # About page components
+│   ├── contact/          # Contact components
+│   ├── portfolio/         # Portfolio components
+│   ├── sections/         # Home page sections
+│   ├── services/         # Services components
+│   └── ui/              # UI components
+├── lib/                  # Utility functions
+├── public/              # Static assets
+├── hooks/               # Custom React hooks
+└── Documentation files   # README, guides, etc.
 ```
 
-### Content
-1. **Services**: Edit `components/services/ServiceCards.tsx`
-2. **Portfolio**: Edit `components/portfolio/PortfolioGrid.tsx`
-3. **Team**: Edit `components/about/TeamSection.tsx`
-4. **Contact Info**: Edit `components/contact/ContactInfo.tsx`
+---
 
-### Images
-Replace placeholder images with your own:
+## 🎨 Customization Guide
+
+### 1. Branding
+- **Logo**: Replace in `components/Navigation.tsx` and `components/Footer.tsx`
+- **Company Name**: Search and replace "TechVerz" throughout the project
+- **Colors**: Edit `tailwind.config.ts` to match your brand colors
+
+### 2. Content
+- **Services**: Update `components/services/ServiceCards.tsx`
+- **Portfolio**: Edit `components/portfolio/PortfolioGrid.tsx`
+- **Team**: Modify `components/about/TeamSection.tsx`
+- **Contact Info**: Update `components/contact/ContactInfo.tsx`
+
+### 3. Images
+- Replace placeholder images in `public/` folder
 - Use high-quality images (min 1920x1080 for hero sections)
-- Optimize images before uploading
-- Update image URLs in component files
+- Optimize images before uploading (recommend WebP format)
 
-### SEO
-Update SEO information in:
-- `app/layout.tsx` - Default metadata
-- Individual page files - Page-specific metadata
-- `app/sitemap.ts` - Sitemap URLs
-- `app/robots.ts` - Robots rules
+### 4. SEO
+- Update metadata in `app/layout.tsx`
+- Edit page-specific metadata in individual page files
+- Update `app/sitemap.ts` with your domain
+- Configure `app/robots.ts`
+
+📖 **For detailed customization instructions, see [CUSTOMIZATION.md](./CUSTOMIZATION.md)**
+
+---
 
 ## 🚀 Deployment
 
 ### Vercel (Recommended)
 1. Push your code to GitHub
 2. Import project in [Vercel](https://vercel.com)
-3. Configure environment variables (if any)
-4. Deploy!
+3. Deploy automatically
 
 ### Other Platforms
-The app can be deployed to any platform that supports Next.js:
-- Netlify
-- AWS Amplify
-- Railway
-- DigitalOcean App Platform
+- **Netlify** - See [DEPLOYMENT.md](./DEPLOYMENT.md)
+- **AWS Amplify** - See [DEPLOYMENT.md](./DEPLOYMENT.md)
+- **DigitalOcean** - See [DEPLOYMENT.md](./DEPLOYMENT.md)
+- **Self-hosted** - Docker configuration included
 
-Build command:
-```bash
-npm run build
-```
+📖 **For detailed deployment instructions, see [DEPLOYMENT.md](./DEPLOYMENT.md)**
 
-Start command:
-```bash
-npm start
-```
+---
 
-## ⚡ Performance Optimizations
-
-### Implemented
-- ✅ Image optimization with Next.js Image
-- ✅ Code splitting and lazy loading
-- ✅ Smooth scrolling with Lenis
-- ✅ Optimized 3D rendering
-- ✅ CSS optimization with Tailwind
-- ✅ Font optimization with Next/Font
-
-### Recommendations
-- Use WebP format for images
-- Implement CDN for static assets
-- Enable compression in production
-- Monitor with Lighthouse and Web Vitals
-
-## 🔧 Scripts
-
-```bash
-# Development
-npm run dev          # Start dev server
-
-# Production
-npm run build        # Build for production
-npm start            # Start production server
-
-# Linting
-npm run lint         # Run ESLint
-```
-
-## 📝 Form Integration
+## 📋 Form Integration
 
 The contact form is currently set up with client-side validation. To integrate with a backend:
 
-1. **Option 1: API Route**
-   - Create `app/api/contact/route.ts`
-   - Add your email service (SendGrid, Resend, etc.)
+### Option 1: API Route
+Create `app/api/contact/route.ts` and add your email service (SendGrid, Resend, etc.)
 
-2. **Option 2: Form Service**
-   - Use services like Formspree, Formspark, or Web3Forms
-   - Update form action in `components/contact/ContactForm.tsx`
+### Option 2: Form Service
+Use services like:
+- **Formspree**
+- **Web3Forms**
+- **EmailJS**
+- **Formspark**
 
-3. **Option 3: Database**
-   - Set up Prisma with your database
-   - Store submissions for later review
+Update form action in `components/contact/ContactForm.tsx`
+
+### Option 3: Database
+Set up Prisma or similar ORM to store form submissions
+
+---
+
+## 📚 Documentation
+
+- **[QUICKSTART.md](./QUICKSTART.md)** - Get started in 5 minutes
+- **[CUSTOMIZATION.md](./CUSTOMIZATION.md)** - Detailed customization guide
+- **[DEPLOYMENT.md](./DEPLOYMENT.md)** - Deployment instructions for all platforms
+
+### 📦 For Sellers (Gumroad/Platforms)
+
+- **[GUMROAD_UPLOAD_GUIDE.md](./GUMROAD_UPLOAD_GUIDE.md)** - Complete guide to upload and sell on Gumroad
+- **[GUMROAD_DESCRIPTION.md](./GUMROAD_DESCRIPTION.md)** - Ready-to-use product description for listings
+- **[VERCEL_DEMO_SETUP.md](./VERCEL_DEMO_SETUP.md)** - Quick guide to set up Vercel demo
+- **[TEMPLATE_INFO.md](./TEMPLATE_INFO.md)** - Template information for sales platforms
+
+---
 
 ## 🎯 Browser Support
 
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers (iOS Safari, Chrome Mobile)
+- ✅ Chrome (latest)
+- ✅ Firefox (latest)
+- ✅ Safari (latest)
+- ✅ Edge (latest)
+- ✅ Mobile browsers (iOS Safari, Chrome Mobile)
+
+---
+
+## 💡 Pro Tips
+
+1. **Development**: Use browser dev tools (F12) to inspect and debug
+2. **Images**: Use WebP format for better performance
+3. **Fonts**: Stick to 2-3 font families maximum
+4. **Colors**: Use a consistent color palette
+5. **Mobile**: Test on actual devices, not just browser resize
+6. **Performance**: Run Lighthouse audit before deploying
+
+---
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+This is a **commercial template**. Purchase includes:
 
-## 🤝 Contributing
+- ✅ Personal or Commercial Use
+- ✅ Single Project License
+- ✅ Lifetime Updates (if available)
+- ✅ Email Support
+- ❌ Reselling or Redistribution
+- ❌ White-label Solutions
+- ❌ Creating derivative templates
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+**For extended licensing options, please contact us.**
 
-## 💬 Support
+---
 
-For support, email hello@slsdigital.com or create an issue in the repository.
+## 🆘 Support
+
+### Getting Help
+- 📧 **Email**: techverzion@gmail.com
+- 💬 **Documentation**: Check the included guides
+- 🐛 **Issues**: Contact us for template-specific issues
+
+### Common Issues
+
+**Q: Form not submitting?**
+A: Configure form backend (see Form Integration section)
+
+**Q: Images not loading?**
+A: Ensure images are in `public/` folder with correct paths
+
+**Q: 3D scene not rendering?**
+A: Check browser console for errors, ensure WebGL support
+
+**Q: Build errors?**
+A: Clear `.next` and `node_modules`, reinstall dependencies
+
+---
+
+## 🔄 Updates & Changelog
+
+### Version 1.0.0
+- Initial release
+- All pages and components included
+- Full documentation
+- Responsive design
+- SEO optimization
+
+---
 
 ## 🙏 Acknowledgments
 
+Built with:
 - [Next.js](https://nextjs.org/)
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Framer Motion](https://www.framer.com/motion/)
 - [Three.js](https://threejs.org/)
-- [Unsplash](https://unsplash.com/) for placeholder images
+- [Lucide Icons](https://lucide.dev/)
 
 ---
 
-Built with ❤️ by SLS Digital Agency
+## ⭐ What You Get
 
+- ✅ Complete source code
+- ✅ All pages and components
+- ✅ Full documentation
+- ✅ TypeScript types
+- ✅ Responsive design
+- ✅ SEO optimized
+- ✅ Performance optimized
+- ✅ Customizable components
+- ✅ Professional code structure
+
+---
+
+<div align="center">
+
+**Ready to launch your digital agency website? Get started now! 🚀**
+
+Made with ❤️ by TechVerz
+
+</div>

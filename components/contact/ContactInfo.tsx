@@ -8,8 +8,8 @@ const contactDetails = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'hello@slsdigital.com',
-    link: 'mailto:hello@slsdigital.com',
+    value: 'hello@techverz.com',
+    link: 'mailto:hello@techverz.com',
   },
   {
     icon: Phone,

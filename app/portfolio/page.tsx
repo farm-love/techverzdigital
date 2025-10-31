@@ -4,7 +4,7 @@ import { CTASection } from '@/components/sections/CTASection';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Portfolio | SLS Digital Agency',
+  title: 'Portfolio | TechVerz Digital Agency',
   description: 'Explore our portfolio of successful digital marketing campaigns, case studies, and creative work.',
 };
 

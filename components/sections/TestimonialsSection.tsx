@@ -11,7 +11,7 @@ const testimonials = [
     name: 'Sarah Johnson',
     role: 'CEO, TechStart Inc',
     image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop',
-    content: 'SLS Digital transformed our social media presence completely. Our engagement increased by 300% in just 3 months. Their creative approach and data-driven strategies are unmatched.',
+    content: 'TechVerz transformed our social media presence completely. Our engagement increased by 300% in just 3 months. Their creative approach and data-driven strategies are unmatched.',
     rating: 5,
     company: 'TechStart Inc',
   },

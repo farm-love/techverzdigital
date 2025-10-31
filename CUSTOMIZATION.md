@@ -1,6 +1,6 @@
 # Customization Guide
 
-This guide will help you customize the SLS Digital Agency website to match your brand.
+This guide will help you customize the TechVerz Digital Agency website to match your brand.
 
 ## 🎨 Branding
 
@@ -377,7 +377,7 @@ app/your-page/page.tsx
 2. Add metadata:
 ```tsx
 export const metadata = {
-  title: 'Your Page | SLS Digital',
+  title: 'Your Page | TechVerz',
   description: 'Your description',
 };
 ```

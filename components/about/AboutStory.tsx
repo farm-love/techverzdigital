@@ -26,7 +26,7 @@ export function AboutStory() {
               </h2>
               <div className="space-y-4 text-gray-300 leading-relaxed">
                 <p>
-                  Founded in 2019, SLS Digital Agency emerged from a simple belief: every business
+                  Founded in 2019, TechVerz Digital Agency emerged from a simple belief: every business
                   deserves access to world-class digital marketing, regardless of size or budget.
                 </p>
                 <p>
